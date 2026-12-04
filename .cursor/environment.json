@@ -1,0 +1,5 @@
+{
+  "name": "River Region Planner",
+  "install": "[ ! -d '/agent/repos/river-region-planner' ] || cd '/agent/repos/river-region-planner' || exit $?\nnpm ci",
+  "start": "[ ! -d '/agent/repos/river-region-planner' ] || cd '/agent/repos/river-region-planner' || exit $?\nexec npm run dev -- --hostname 0.0.0.0 --port 3417"
+}
